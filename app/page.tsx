@@ -18,7 +18,7 @@ export default function LandingPage() {
   const handleVerificationSuccess = () => {
     setShowVerification(false)
     // Redirect to Play Store
-    window.open("https://play.google.com/store/apps/details?id=com.yourenglish.isgood", "_blank")
+    window.open("", "_blank")
   }
 
   const handleVerificationCancel = () => {
